@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Laboratorio 2</string>
+    <string name="etNombre">Nombres</string>
+    <string name="etEdad">Edad</string>
+    <string name="etDepartamento">Departamento</string>
+    <string name="btnAgregar">Agregar</string>
+    <string name="tvDetalles">Los detalles aparecerán aquí</string>
+    <string name="lvNombres">Los nombres aparecerán aquí</string>
+</resources>
